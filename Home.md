@@ -16,7 +16,7 @@ In here you can find:
 -  grepper.lsp  : interactive regex tester
 -  life.lsp     : simple version of Life
 -  markdown.lsp : implementation of John Gruber's Markdown
--  mycroft.lsp  : profile newLISP scripts
+-  [[mycroft.lsp|Mycroft.md]]  : profile newLISP scripts
 -  mystic-rose-canvas.lsp : draw mystic roses in HTML
 -  newlisp-parser : parses newLISP files, replaces nestor.lsp
 -  nldb:
@@ -34,4 +34,4 @@ In here you can find:
 -  tictactoe-gui.lsp : 0s and Xs
 -  timeutilities.lsp : using FOOP to play with dates and times
 
-Last edited: 2011-09-18 13:20:23
+Last edited: 2011-09-18 14:40:53
