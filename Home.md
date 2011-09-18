@@ -34,7 +34,7 @@ In here you can find:
 -  tictactoe-gui.lsp : 0s and Xs
 -  timeutilities.lsp : using FOOP to play with dates and times
 
-[[Test]]
+[[Test.md]]
 
 
 Last edited: 2011-09-18 14:40:53
