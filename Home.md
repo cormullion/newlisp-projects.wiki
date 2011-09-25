@@ -11,14 +11,16 @@ In here you can find:
       - blog.lsp  : simple blogging plugin     
       - nldb.lsp  : simple pure newLISP database 
       - twitter-graph.lsp : draw graph of twitter frequencies
-      - twitter-search.lsp : handler for above
+      - twitter-search.lsp : handler for above   
+-  external-syntax-highlighting.lsp : see newlisp-doc
 -  find-duplicate-files.lsp : find all duplicate files (MacOS X)
 -  grepper.lsp  : interactive regex tester
 -  life.lsp     : simple version of Life
 -  markdown.lsp : implementation of John Gruber's Markdown
--  [[mycroft.lsp|Mycroft]]  : profile newLISP scripts
+-  [[mycroft.lsp|Mycroft]] : profile newLISP scripts
 -  mystic-rose-canvas.lsp : draw mystic roses in HTML
 -  [[newlisp-parser.lsp|Newlisp-Parser]] : parses newLISP files, replaces nestor.lsp
+-  [[newlispdoc-ext.lsp|Newlispdoc-ext]] : fork of official newlispdoc
 -  nldb:
       - elements.nldb : test database for simple pure newLISP database
       - nldb.lsp : I thought I'd done this one already
@@ -37,4 +39,4 @@ In here you can find:
 
 
 
-Last edited: 2011-09-18 14:40:53
+Last edited: 2011-09-25 17:28:55
