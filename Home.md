@@ -15,6 +15,7 @@ In here you can find:
 -  external-syntax-highlighting.lsp : see newlisp-doc
 -  find-duplicate-files.lsp : find all duplicate files (MacOS X)
 -  grepper.lsp  : interactive regex tester
+-  [[irc.lsp|Irc]]  : basic IRC library
 -  life.lsp     : simple version of Life
 -  markdown.lsp : implementation of John Gruber's Markdown
 -  [[mycroft.lsp|Mycroft]] : profile newLISP scripts
@@ -36,7 +37,4 @@ In here you can find:
 -  tictactoe-gui.lsp : 0s and Xs
 -  timeutilities.lsp : using FOOP to play with dates and times
 
-
-
-
-Last edited: 2011-09-25 17:28:55
+Last edited: 2011-10-18 16:01:16
