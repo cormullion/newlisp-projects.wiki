@@ -36,5 +36,3 @@ In here you can find:
 -  sparkline.lsp : small graphics using newLISP-GS
 -  tictactoe-gui.lsp : 0s and Xs
 -  timeutilities.lsp : using FOOP to play with dates and times
-
-Last edited: 2011-10-18 16:01:16
