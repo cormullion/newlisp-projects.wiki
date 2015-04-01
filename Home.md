@@ -34,5 +34,6 @@ In here you can find:
 -  README
 -  reversi.lsp : simple port of Reversi
 -  sparkline.lsp : small graphics using newLISP-GS
--  tictactoe-gui.lsp : 0s and Xs
+-  tictactoe-gui.lsp : 0s and Xs 
 -  timeutilities.lsp : using FOOP to play with dates and times
+
